@@ -2,7 +2,7 @@
 
 Portfolio demo, not a client project. An Angular 22 orders screen that breaks on phones, and the fixed version next to it.
 
-**Live demo:** _add the Vercel link here_
+**Live demo:** https://angular-mobile-table-fix-demo.vercel.app
 
 ## What was broken and how it was fixed
 
